@@ -1,0 +1,59 @@
+use quizdb;
+
+show tables;
+
+select * from question;
+select * from question_choices;
+select * from question_correct_answers;
+
+
+-- Question 1
+INSERT INTO question (id, question_text, question_type, subject) VALUES (1, 'What is the size of int in Java?', 'MCQ', 'Java');
+INSERT INTO question_choices (question_id, choices) VALUES (1, '16-bit'), (1, '32-bit'), (1, '64-bit'), (1, 'Depends on JVM');
+INSERT INTO question_correct_answers (question_id, correct_answers) VALUES (1, '32-bit');
+
+-- Question 2
+INSERT INTO question (id, question_text, question_type, subject) VALUES (2, 'Which keyword is used to inherit a class?', 'MCQ', 'Java');
+INSERT INTO question_choices (question_id, choices) VALUES (2, 'implements'), (2, 'extends'), (2, 'inherits'), (2, 'super');
+INSERT INTO question_correct_answers (question_id, correct_answers) VALUES (2, 'extends');
+
+-- Question 3
+INSERT INTO question (id, question_text, question_type, subject) VALUES (3, 'Which collection allows duplicate elements?', 'MCQ', 'Java');
+INSERT INTO question_choices (question_id, choices) VALUES (3, 'Set'), (3, 'List'), (3, 'Map'), (3, 'Queue');
+INSERT INTO question_correct_answers (question_id, correct_answers) VALUES (3, 'List');
+
+-- Question 4
+INSERT INTO question (id, question_text, question_type, subject) VALUES (4, 'Which method is called when an object is created?', 'MCQ', 'Java');
+INSERT INTO question_choices (question_id, choices) VALUES (4, 'finalize()'), (4, 'constructor'), (4, 'main()'), (4, 'init()');
+INSERT INTO question_correct_answers (question_id, correct_answers) VALUES (4, 'constructor');
+
+-- Question 5
+INSERT INTO question (id, question_text, question_type, subject) VALUES (5, 'Which of the following are access modifiers?', 'MCQ', 'Java');
+INSERT INTO question_choices (question_id, choices) VALUES (5, 'public'), (5, 'private'), (5, 'protected'), (5, 'friendly');
+INSERT INTO question_correct_answers (question_id, correct_answers) VALUES (5, 'public'), (5, 'private'), (5, 'protected');
+
+
+-- Question 6
+INSERT INTO question (id, question_text, question_type, subject) VALUES (6, 'Which keyword is used to define a function?', 'MCQ', 'Python');
+INSERT INTO question_choices (question_id, choices) VALUES (6, 'def'), (6, 'function'), (6, 'fun'), (6, 'define');
+INSERT INTO question_correct_answers (question_id, correct_answers) VALUES (6, 'def');
+
+-- Question 7
+INSERT INTO question (id, question_text, question_type, subject) VALUES (7, 'Which of the following are Python data types?', 'MCQ', 'Python');
+INSERT INTO question_choices (question_id, choices) VALUES (7, 'list'), (7, 'tuple'), (7, 'array'), (7, 'set');
+INSERT INTO question_correct_answers (question_id, correct_answers) VALUES (7, 'list'), (7, 'tuple'), (7, 'set');
+
+-- Question 8
+INSERT INTO question (id, question_text, question_type, subject) VALUES (8, 'Which keyword is used for exception handling?', 'MCQ', 'Python');
+INSERT INTO question_choices (question_id, choices) VALUES (8, 'try'), (8, 'catch'), (8, 'except'), (8, 'finally');
+INSERT INTO question_correct_answers (question_id, correct_answers) VALUES (8, 'try'), (8, 'except'), (8, 'finally');
+
+-- Question 9
+INSERT INTO question (id, question_text, question_type, subject) VALUES (9, 'How do you start a comment in Python?', 'MCQ', 'Python');
+INSERT INTO question_choices (question_id, choices) VALUES (9, '//'), (9, '#'), (9, '/*'), (9, '--');
+INSERT INTO question_correct_answers (question_id, correct_answers) VALUES (9, '#');
+
+-- Question 10
+INSERT INTO question (id, question_text, question_type, subject) VALUES (10, 'Which of these are valid Python loops?', 'MCQ', 'Python');
+INSERT INTO question_choices (question_id, choices) VALUES (10, 'for'), (10, 'while'), (10, 'do-while'), (10, 'loop');
+INSERT INTO question_correct_answers (question_id, correct_answers) VALUES (10, 'for'), (10, 'while');

@@ -1,0 +1,252 @@
+[
+  {
+    "question": "Which of these is a functional interface in Java?",
+    "options": ["Runnable", "Comparator", "ActionListener", "All of the above"],
+    "correct_answer": "All of the above"
+  },
+  {
+    "question": "Which method is used to start a thread in Java?",
+    "options": ["run()", "start()", "init()", "execute()"],
+    "correct_answer": "start()"
+  },
+  {
+    "question": "What is the output of Integer a=127; Integer b=127; System.out.println a==b?",
+    "options": ["true", "false", "Compilation error", "Runtime exception"],
+    "correct_answer": "true"
+  },
+  {
+    "question": "Which collection class allows null elements?",
+    "options": ["HashMap", "HashSet", "ArrayList", "All of the above"],
+    "correct_answer": "All of the above"
+  },
+  {
+    "question": "What is the default value of a boolean in Java?",
+    "options": ["true", "false", "null", "False"],
+    "correct_answer": "false"
+  },
+  {
+    "question": "Which package contains ArrayList?",
+    "options": ["java.util", "java.lang", "java.io", "java.collections"],
+    "correct_answer": "java.util"
+  },
+  {
+    "question": "Which of the following is an immutable class in Java?",
+    "options": ["String", "StringBuilder", "StringBuffer", "ArrayList"],
+    "correct_answer": "String"
+  },
+  {
+    "question": "What is the correct way to handle checked exceptions?",
+    "options": ["try-catch", "throws", "Both A and B", "None"],
+    "correct_answer": "Both A and B"
+  },
+  {
+    "question": "What will be the output of System.out.println (10+20+'Java');?",
+    "options": ["30Java", "Java30", "1020Java", "Error"],
+    "correct_answer": "30Java"
+  },
+  {
+    "question": "Which keyword is used to prevent method overriding?",
+    "options": ["final", "static", "abstract", "synchronized"],
+    "correct_answer": "final"
+  },
+  {
+    "question": "Which is a marker interface in Java?",
+    "options": ["Serializable", "Comparable", "Cloneable", "Both A and C"],
+    "correct_answer": "Both A and C"
+  },
+  {
+    "question": "What is Autoboxing?",
+    "options": ["Converting primitive to object", "Object to primitive", "Converting arrays", "None"],
+    "correct_answer": "Converting primitive to object"
+  },
+  {
+    "question": "Which keyword is used to define a constant in Java?",
+    "options": ["final", "static", "const", "immutable"],
+    "correct_answer": "final"
+  },
+  {
+    "question": "Which method of Object class is used to get hash code?",
+    "options": ["hashCode()", "getHash()", "code()", "getCode()"],
+    "correct_answer": "hashCode()"
+  },
+  {
+    "question": "What is volatile used for in Java?",
+    "options": ["Thread visibility", "Synchronization", "Static variables", "Garbage collection"],
+    "correct_answer": "Thread visibility"
+  },
+  {
+    "question": "Which method ensures proper cleanup of resources?",
+    "options": ["finalize()", "garbageCollect()", "cleanUp()", "dispose()"],
+    "correct_answer": "finalize()"
+  },
+  {
+    "question": "Which thread method makes the currently executing thread pause?",
+    "options": ["sleep()", "wait()", "yield()", "stop()"],
+    "correct_answer": "sleep()"
+  },
+  {
+    "question": "What is the difference between wait() and sleep()?",
+    "options": ["wait releases lock", "sleep doesn't release lock", "Both A and B", "None"],
+    "correct_answer": "Both A and B"
+  },
+  {
+    "question": "Which Java feature allows runtime polymorphism?",
+    "options": ["Overloading", "Overriding", "Abstract class", "Interfaces"],
+    "correct_answer": "Overriding"
+  },
+  {
+    "question": "What is the output of Math.round(2.5)?",
+    "options": ["2", "3", "2.5", "Error"],
+    "correct_answer": "3"
+  },
+  {
+    "question": "Which exception is unchecked?",
+    "options": ["IOException", "NullPointerException", "SQLException", "FileNotFoundException"],
+    "correct_answer": "NullPointerException"
+  },
+  {
+    "question": "Which interface in java.util.concurrent helps with atomic operations?",
+    "options": ["AtomicInteger", "ConcurrentHashMap", "ReentrantLock", "Semaphore"],
+    "correct_answer": "AtomicInteger"
+  },
+  {
+    "question": "Which Java 8 feature allows treating functionality as method argument?",
+    "options": ["Lambda expressions", "Streams", "Optional", "Generics"],
+    "correct_answer": "Lambda expressions"
+  },
+  {
+    "question": "Which method is used to sort a list in Java 8?",
+    "options": ["Collections.sort()", "list.sort()", "Both A and B", "None"],
+    "correct_answer": "Both A and B"
+  },
+  {
+    "question": "Which Java keyword is used for method reference?",
+    "options": ["::", "->", "lambda", "ref"],
+    "correct_answer": "::"
+  },
+  {
+    "question": "What is Optional in Java 8?",
+    "options": ["To avoid null pointer", "For default values", "Stream wrapper", "Collection"],
+    "correct_answer": "To avoid null pointer"
+  },
+  {
+    "question": "Which stream method is intermediate?",
+    "options": ["map()", "reduce()", "collect()", "forEach()"],
+    "correct_answer": "map()"
+  },
+  {
+    "question": "Which stream method is terminal?",
+    "options": ["filter()", "map()", "forEach()", "peek()"],
+    "correct_answer": "forEach()"
+  },
+  {
+    "question": "Which method returns true if object is of certain class?",
+    "options": ["instanceof", "isInstance", "getClass", "isAssignable"],
+    "correct_answer": "instanceof"
+  },
+  {
+    "question": "Which Java 8 class is used for date without time?",
+    "options": ["LocalDate", "LocalTime", "LocalDateTime", "Date"],
+    "correct_answer": "LocalDate"
+  },
+  {
+    "question": "Which Java collection is thread-safe?",
+    "options": ["Hashtable", "HashMap", "ArrayList", "LinkedList"],
+    "correct_answer": "Hashtable"
+  },
+  {
+    "question": "Which Java keyword prevents inheritance?",
+    "options": ["final", "static", "abstract", "transient"],
+    "correct_answer": "final"
+  },
+  {
+    "question": "Which design pattern is used to create objects without exposing creation logic?",
+    "options": ["Singleton", "Factory", "Builder", "Observer"],
+    "correct_answer": "Factory"
+  },
+  {
+    "question": "Which Java class is used for reading a file line by line?",
+    "options": ["BufferedReader", "FileReader", "Scanner", "All of the above"],
+    "correct_answer": "BufferedReader"
+  },
+  {
+    "question": "Which Java exception is thrown for invalid casting?",
+    "options": ["ClassCastException", "IOException", "SQLException", "NullPointerException"],
+    "correct_answer": "ClassCastException"
+  },
+  {
+    "question": "Which Java keyword is used to define a thread-safe singleton?",
+    "options": ["synchronized", "static", "volatile", "All of the above"],
+    "correct_answer": "synchronized"
+  },
+  {
+    "question": "What does transient keyword do?",
+    "options": ["Skip serialization", "Temporary variable", "Static variable", "Final variable"],
+    "correct_answer": "Skip serialization"
+  },
+  {
+    "question": "Which Java collection allows duplicate elements?",
+    "options": ["List", "Set", "Map", "None"],
+    "correct_answer": "List"
+  },
+  {
+    "question": "Which is a concurrent collection?",
+    "options": ["ConcurrentHashMap", "HashMap", "TreeMap", "ArrayList"],
+    "correct_answer": "ConcurrentHashMap"
+  },
+  {
+    "question": "Which is the root interface of all Java collections?",
+    "options": ["Collection", "Iterable", "Map", "List"],
+    "correct_answer": "Collection"
+  },
+  {
+    "question": "Which Java feature allows multiple exception handling in one catch?",
+    "options": ["Multi-catch", "Try-with-resources", "Finally block", "throws"],
+    "correct_answer": "Multi-catch"
+  },
+  {
+    "question": "Which class is thread-safe version of StringBuilder?",
+    "options": ["StringBuffer", "String", "StringBuilder", "StringTokenizer"],
+    "correct_answer": "StringBuffer"
+  },
+  {
+    "question": "Which Java package is used for concurrency utilities?",
+    "options": ["java.util.concurrent", "java.util.concurrent.atomic", "java.util.concurrent.locks", "All"],
+    "correct_answer": "All"
+  },
+  {
+    "question": "Which Java feature improves code readability and maintenance?",
+    "options": ["Lambda expressions", "Generics", "Stream API", "All"],
+    "correct_answer": "All"
+  },
+  {
+    "question": "What does ForkJoinPool help with?",
+    "options": ["Parallel execution", "Thread creation", "Deadlock prevention", "Synchronization"],
+    "correct_answer": "Parallel execution"
+  },
+  {
+    "question": "Which Java 8 interface has forEach default method?",
+    "options": ["Iterable", "Collection", "List", "Map"],
+    "correct_answer": "Iterable"
+  },
+  {
+    "question": "Which method of Optional returns value or default?",
+    "options": ["orElse()", "get()", "ifPresent()", "map()"],
+    "correct_answer": "orElse()"
+  },
+  {
+    "question": "Which Java 8 feature allows data manipulation on collections?",
+    "options": ["Streams", "Lambdas", "Optional", "Date/Time API"],
+    "correct_answer": "Streams"
+  },
+  {
+    "question": "Which keyword is used to inherit a class in Java?",
+    "options": ["a) this", "b) super", "c) extends", "d) implements"],
+    "correct_answer": "c) extends"
+  },
+  {
+    "question": "A constructor must have a return type.",
+    "options": ["true", "false"],
+    "correct_answer": "false"
+  }
+]
